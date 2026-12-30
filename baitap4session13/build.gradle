@@ -1,0 +1,7 @@
+plugins {
+    id 'base'
+}
+
+tasks.named('build') {
+    dependsOn ':gateway-service:build', ':identity-service:build'
+}

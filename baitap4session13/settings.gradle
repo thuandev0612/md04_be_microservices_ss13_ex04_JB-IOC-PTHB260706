@@ -1,0 +1,2 @@
+rootProject.name = 'baitap4session13'
+include 'gateway-service', 'identity-service'
